@@ -1,0 +1,428 @@
+{
+  "s01_connected_globe": {
+    "path": "assets/scenes/s01_connected_globe.png"
+  },
+  "s01_connected_globe.png": {
+    "path": "assets/scenes/s01_connected_globe.png"
+  },
+  "assets/scenes/s01_connected_globe.png": {
+    "path": "assets/scenes/s01_connected_globe.png"
+  },
+  "s07_instagram_neon_void": {
+    "path": "assets/scenes/s07_instagram_neon_void.png"
+  },
+  "s07_instagram_neon_void.png": {
+    "path": "assets/scenes/s07_instagram_neon_void.png"
+  },
+  "assets/scenes/s07_instagram_neon_void.png": {
+    "path": "assets/scenes/s07_instagram_neon_void.png"
+  },
+  "s09_ai_neural_core": {
+    "path": "assets/scenes/s09_ai_neural_core.png"
+  },
+  "s09_ai_neural_core.png": {
+    "path": "assets/scenes/s09_ai_neural_core.png"
+  },
+  "assets/scenes/s09_ai_neural_core.png": {
+    "path": "assets/scenes/s09_ai_neural_core.png"
+  },
+  "s09_ai_awakening_horizon": {
+    "path": "assets/scenes/s09_ai_awakening_horizon.png"
+  },
+  "s09_ai_awakening_horizon.png": {
+    "path": "assets/scenes/s09_ai_awakening_horizon.png"
+  },
+  "assets/scenes/s09_ai_awakening_horizon.png": {
+    "path": "assets/scenes/s09_ai_awakening_horizon.png"
+  },
+  "s10_digital_dawn_earth": {
+    "path": "assets/scenes/s10_digital_dawn_earth.png"
+  },
+  "s10_digital_dawn_earth.png": {
+    "path": "assets/scenes/s10_digital_dawn_earth.png"
+  },
+  "assets/scenes/s10_digital_dawn_earth.png": {
+    "path": "assets/scenes/s10_digital_dawn_earth.png"
+  },
+  "s10_stage_triumph_rays": {
+    "path": "assets/scenes/s10_stage_triumph_rays.png"
+  },
+  "s10_stage_triumph_rays.png": {
+    "path": "assets/scenes/s10_stage_triumph_rays.png"
+  },
+  "assets/scenes/s10_stage_triumph_rays.png": {
+    "path": "assets/scenes/s10_stage_triumph_rays.png"
+  },
+  "s01_dark_phone_glow": {
+    "path": "assets/scenes/s01_dark_phone_glow.png"
+  },
+  "s01_dark_phone_glow.png": {
+    "path": "assets/scenes/s01_dark_phone_glow.png"
+  },
+  "assets/scenes/s01_dark_phone_glow.png": {
+    "path": "assets/scenes/s01_dark_phone_glow.png"
+  },
+  "s03_whatsapp_portal": {
+    "path": "assets/scenes/s03_whatsapp_portal.png"
+  },
+  "s03_whatsapp_portal.png": {
+    "path": "assets/scenes/s03_whatsapp_portal.png"
+  },
+  "assets/scenes/s03_whatsapp_portal.png": {
+    "path": "assets/scenes/s03_whatsapp_portal.png"
+  },
+  "s05_youtube_studio_desk": {
+    "path": "assets/scenes/s05_youtube_studio_desk.png"
+  },
+  "s05_youtube_studio_desk.png": {
+    "path": "assets/scenes/s05_youtube_studio_desk.png"
+  },
+  "assets/scenes/s05_youtube_studio_desk.png": {
+    "path": "assets/scenes/s05_youtube_studio_desk.png"
+  },
+  "s05_snapchat_prism_illusions": {
+    "path": "assets/scenes/s05_snapchat_prism_illusions.png"
+  },
+  "s05_snapchat_prism_illusions.png": {
+    "path": "assets/scenes/s05_snapchat_prism_illusions.png"
+  },
+  "assets/scenes/s05_snapchat_prism_illusions.png": {
+    "path": "assets/scenes/s05_snapchat_prism_illusions.png"
+  },
+  "phone_night_01": {
+    "path": "assets/yt_clips/phone_night_01.mp4",
+    "durationFrames": 480
+  },
+  "phone_night_01.mp4": {
+    "path": "assets/yt_clips/phone_night_01.mp4",
+    "durationFrames": 480
+  },
+  "assets/yt_clips/phone_night_01.mp4": {
+    "path": "assets/yt_clips/phone_night_01.mp4",
+    "durationFrames": 480
+  },
+  "students_study_01": {
+    "path": "assets/yt_clips/students_study_01.mp4",
+    "durationFrames": 450
+  },
+  "students_study_01.mp4": {
+    "path": "assets/yt_clips/students_study_01.mp4",
+    "durationFrames": 450
+  },
+  "assets/yt_clips/students_study_01.mp4": {
+    "path": "assets/yt_clips/students_study_01.mp4",
+    "durationFrames": 450
+  },
+  "fiber_glow_01": {
+    "path": "assets/yt_clips/fiber_glow_01.mp4",
+    "durationFrames": 420
+  },
+  "fiber_glow_01.mp4": {
+    "path": "assets/yt_clips/fiber_glow_01.mp4",
+    "durationFrames": 420
+  },
+  "assets/yt_clips/fiber_glow_01.mp4": {
+    "path": "assets/yt_clips/fiber_glow_01.mp4",
+    "durationFrames": 420
+  },
+  "earth_orbit_01": {
+    "path": "assets/yt_clips/earth_orbit_01.mp4",
+    "durationFrames": 750
+  },
+  "earth_orbit_01.mp4": {
+    "path": "assets/yt_clips/earth_orbit_01.mp4",
+    "durationFrames": 750
+  },
+  "assets/yt_clips/earth_orbit_01.mp4": {
+    "path": "assets/yt_clips/earth_orbit_01.mp4",
+    "durationFrames": 750
+  },
+  "golden_mountains_01": {
+    "path": "assets/yt_clips/golden_mountains_01.mp4",
+    "durationFrames": 297
+  },
+  "golden_mountains_01.mp4": {
+    "path": "assets/yt_clips/golden_mountains_01.mp4",
+    "durationFrames": 297
+  },
+  "assets/yt_clips/golden_mountains_01.mp4": {
+    "path": "assets/yt_clips/golden_mountains_01.mp4",
+    "durationFrames": 297
+  },
+  "earth_night_01": {
+    "path": "assets/yt_clips/earth_night_01.mp4",
+    "durationFrames": 435
+  },
+  "earth_night_01.mp4": {
+    "path": "assets/yt_clips/earth_night_01.mp4",
+    "durationFrames": 435
+  },
+  "assets/yt_clips/earth_night_01.mp4": {
+    "path": "assets/yt_clips/earth_night_01.mp4",
+    "durationFrames": 435
+  },
+  "earth_spin_01": {
+    "path": "assets/yt_clips/earth_spin_01.mp4",
+    "durationFrames": 449
+  },
+  "earth_spin_01.mp4": {
+    "path": "assets/yt_clips/earth_spin_01.mp4",
+    "durationFrames": 449
+  },
+  "assets/yt_clips/earth_spin_01.mp4": {
+    "path": "assets/yt_clips/earth_spin_01.mp4",
+    "durationFrames": 449
+  },
+  "balloons_sky_01": {
+    "path": "assets/yt_clips/balloons_sky_01.mp4",
+    "durationFrames": 420
+  },
+  "balloons_sky_01.mp4": {
+    "path": "assets/yt_clips/balloons_sky_01.mp4",
+    "durationFrames": 420
+  },
+  "assets/yt_clips/balloons_sky_01.mp4": {
+    "path": "assets/yt_clips/balloons_sky_01.mp4",
+    "durationFrames": 420
+  },
+  "ocean_drone_01": {
+    "path": "assets/yt_clips/ocean_drone_01.mp4",
+    "durationFrames": 660
+  },
+  "ocean_drone_01.mp4": {
+    "path": "assets/yt_clips/ocean_drone_01.mp4",
+    "durationFrames": 660
+  },
+  "assets/yt_clips/ocean_drone_01.mp4": {
+    "path": "assets/yt_clips/ocean_drone_01.mp4",
+    "durationFrames": 660
+  },
+  "clouds_sky_01": {
+    "path": "assets/yt_clips/clouds_sky_01.mp4",
+    "durationFrames": 600
+  },
+  "clouds_sky_01.mp4": {
+    "path": "assets/yt_clips/clouds_sky_01.mp4",
+    "durationFrames": 600
+  },
+  "assets/yt_clips/clouds_sky_01.mp4": {
+    "path": "assets/yt_clips/clouds_sky_01.mp4",
+    "durationFrames": 600
+  },
+  "sea_waves_01": {
+    "path": "assets/yt_clips/sea_waves_01.mp4",
+    "durationFrames": 600
+  },
+  "sea_waves_01.mp4": {
+    "path": "assets/yt_clips/sea_waves_01.mp4",
+    "durationFrames": 600
+  },
+  "assets/yt_clips/sea_waves_01.mp4": {
+    "path": "assets/yt_clips/sea_waves_01.mp4",
+    "durationFrames": 600
+  },
+  "stock_chart_01": {
+    "path": "assets/yt_clips/stock_chart_01.mp4",
+    "durationFrames": 420
+  },
+  "stock_chart_01.mp4": {
+    "path": "assets/yt_clips/stock_chart_01.mp4",
+    "durationFrames": 420
+  },
+  "assets/yt_clips/stock_chart_01.mp4": {
+    "path": "assets/yt_clips/stock_chart_01.mp4",
+    "durationFrames": 420
+  },
+  "neon_drive_01": {
+    "path": "assets/yt_clips/neon_drive_01.mp4",
+    "durationFrames": 438
+  },
+  "neon_drive_01.mp4": {
+    "path": "assets/yt_clips/neon_drive_01.mp4",
+    "durationFrames": 438
+  },
+  "assets/yt_clips/neon_drive_01.mp4": {
+    "path": "assets/yt_clips/neon_drive_01.mp4",
+    "durationFrames": 438
+  },
+  "dogs_playing_01": {
+    "path": "assets/yt_clips/dogs_playing_01.mp4",
+    "durationFrames": 660
+  },
+  "dogs_playing_01.mp4": {
+    "path": "assets/yt_clips/dogs_playing_01.mp4",
+    "durationFrames": 660
+  },
+  "assets/yt_clips/dogs_playing_01.mp4": {
+    "path": "assets/yt_clips/dogs_playing_01.mp4",
+    "durationFrames": 660
+  },
+  "puppy_playtime_01": {
+    "path": "assets/yt_clips/puppy_playtime_01.mp4",
+    "durationFrames": 599
+  },
+  "puppy_playtime_01.mp4": {
+    "path": "assets/yt_clips/puppy_playtime_01.mp4",
+    "durationFrames": 599
+  },
+  "assets/yt_clips/puppy_playtime_01.mp4": {
+    "path": "assets/yt_clips/puppy_playtime_01.mp4",
+    "durationFrames": 599
+  },
+  "diwali_diyas_01": {
+    "path": "assets/yt_clips/diwali_diyas_01.mp4",
+    "durationFrames": 419
+  },
+  "diwali_diyas_01.mp4": {
+    "path": "assets/yt_clips/diwali_diyas_01.mp4",
+    "durationFrames": 419
+  },
+  "assets/yt_clips/diwali_diyas_01.mp4": {
+    "path": "assets/yt_clips/diwali_diyas_01.mp4",
+    "durationFrames": 419
+  },
+  "concert_lights_01": {
+    "path": "assets/yt_clips/concert_lights_01.mp4",
+    "durationFrames": 840
+  },
+  "concert_lights_01.mp4": {
+    "path": "assets/yt_clips/concert_lights_01.mp4",
+    "durationFrames": 840
+  },
+  "assets/yt_clips/concert_lights_01.mp4": {
+    "path": "assets/yt_clips/concert_lights_01.mp4",
+    "durationFrames": 840
+  },
+  "neural_plexus_01": {
+    "path": "assets/yt_clips/neural_plexus_01.mp4",
+    "durationFrames": 345
+  },
+  "neural_plexus_01.mp4": {
+    "path": "assets/yt_clips/neural_plexus_01.mp4",
+    "durationFrames": 345
+  },
+  "assets/yt_clips/neural_plexus_01.mp4": {
+    "path": "assets/yt_clips/neural_plexus_01.mp4",
+    "durationFrames": 345
+  },
+  "cyber_city_01": {
+    "path": "assets/yt_clips/cyber_city_01.mp4",
+    "durationFrames": 750
+  },
+  "cyber_city_01.mp4": {
+    "path": "assets/yt_clips/cyber_city_01.mp4",
+    "durationFrames": 750
+  },
+  "assets/yt_clips/cyber_city_01.mp4": {
+    "path": "assets/yt_clips/cyber_city_01.mp4",
+    "durationFrames": 750
+  },
+  "space_sunrise_01": {
+    "path": "assets/yt_clips/space_sunrise_01.mp4",
+    "durationFrames": 420
+  },
+  "space_sunrise_01.mp4": {
+    "path": "assets/yt_clips/space_sunrise_01.mp4",
+    "durationFrames": 420
+  },
+  "assets/yt_clips/space_sunrise_01.mp4": {
+    "path": "assets/yt_clips/space_sunrise_01.mp4",
+    "durationFrames": 420
+  },
+  "neon_tunnel_01": {
+    "path": "assets/yt_clips/neon_tunnel_01.mp4",
+    "durationFrames": 750
+  },
+  "neon_tunnel_01.mp4": {
+    "path": "assets/yt_clips/neon_tunnel_01.mp4",
+    "durationFrames": 750
+  },
+  "assets/yt_clips/neon_tunnel_01.mp4": {
+    "path": "assets/yt_clips/neon_tunnel_01.mp4",
+    "durationFrames": 750
+  },
+  "earth_daynight_01": {
+    "path": "assets/yt_clips/earth_daynight_01.mp4",
+    "durationFrames": 242
+  },
+  "earth_daynight_01.mp4": {
+    "path": "assets/yt_clips/earth_daynight_01.mp4",
+    "durationFrames": 242
+  },
+  "assets/yt_clips/earth_daynight_01.mp4": {
+    "path": "assets/yt_clips/earth_daynight_01.mp4",
+    "durationFrames": 242
+  },
+  "blue_network_01": {
+    "path": "assets/yt_clips/blue_network_01.mp4",
+    "durationFrames": 540
+  },
+  "blue_network_01.mp4": {
+    "path": "assets/yt_clips/blue_network_01.mp4",
+    "durationFrames": 540
+  },
+  "assets/yt_clips/blue_network_01.mp4": {
+    "path": "assets/yt_clips/blue_network_01.mp4",
+    "durationFrames": 540
+  },
+  "fireworks_01": {
+    "path": "assets/yt_clips/fireworks_01.mp4",
+    "durationFrames": 720
+  },
+  "fireworks_01.mp4": {
+    "path": "assets/yt_clips/fireworks_01.mp4",
+    "durationFrames": 720
+  },
+  "assets/yt_clips/fireworks_01.mp4": {
+    "path": "assets/yt_clips/fireworks_01.mp4",
+    "durationFrames": 720
+  },
+  "circuit_board_01": {
+    "path": "assets/yt_clips/circuit_board_01.mp4",
+    "durationFrames": 422
+  },
+  "circuit_board_01.mp4": {
+    "path": "assets/yt_clips/circuit_board_01.mp4",
+    "durationFrames": 422
+  },
+  "assets/yt_clips/circuit_board_01.mp4": {
+    "path": "assets/yt_clips/circuit_board_01.mp4",
+    "durationFrames": 422
+  },
+  "data_stream_01": {
+    "path": "assets/yt_clips/data_stream_01.mp4",
+    "durationFrames": 420
+  },
+  "data_stream_01.mp4": {
+    "path": "assets/yt_clips/data_stream_01.mp4",
+    "durationFrames": 420
+  },
+  "assets/yt_clips/data_stream_01.mp4": {
+    "path": "assets/yt_clips/data_stream_01.mp4",
+    "durationFrames": 420
+  },
+  "cute_puppy_01": {
+    "path": "assets/yt_clips/cute_puppy_01.mp4",
+    "durationFrames": 330
+  },
+  "cute_puppy_01.mp4": {
+    "path": "assets/yt_clips/cute_puppy_01.mp4",
+    "durationFrames": 330
+  },
+  "assets/yt_clips/cute_puppy_01.mp4": {
+    "path": "assets/yt_clips/cute_puppy_01.mp4",
+    "durationFrames": 330
+  },
+  "indian_cooking_01": {
+    "path": "assets/yt_clips/indian_cooking_01.mp4",
+    "durationFrames": 239
+  },
+  "indian_cooking_01.mp4": {
+    "path": "assets/yt_clips/indian_cooking_01.mp4",
+    "durationFrames": 239
+  },
+  "assets/yt_clips/indian_cooking_01.mp4": {
+    "path": "assets/yt_clips/indian_cooking_01.mp4",
+    "durationFrames": 239
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "class5-video-studio",
+  "version": "1.0.0",
+  "description": "Remotion 1080p studio for Class 5 Annual Function - Screen Ke Us Paar",
+  "main": "index.js",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "prepare-assets": "node scripts/prepare_assets.mjs",
+    "render": "node scripts/render.mjs",
+    "studio": "remotion studio src/index.ts"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@remotion/cli": "^4.0.440",
+    "@remotion/google-fonts": "^4.0.440",
+    "@remotion/transitions": "^4.0.440",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.440"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.7",
+    "typescript": "^5.7.3"
+  }
+}

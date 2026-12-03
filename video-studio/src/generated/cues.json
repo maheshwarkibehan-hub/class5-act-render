@@ -1,0 +1,909 @@
+{
+  "fps": 30,
+  "durationSec": 478.53,
+  "totalFrames": 14356,
+  "scenes": [
+    {
+      "id": "scene_01_intro_social_media",
+      "startSec": 0,
+      "endSec": 45.5,
+      "mode": "hybrid",
+      "mood": "tech_teal",
+      "pixelOverlay": 0.16,
+      "shots": [
+        {
+          "startSec": 0,
+          "endSec": 5,
+          "assetType": "ai_scene",
+          "assetKey": "s01_connected_globe",
+          "cameraMotion": "push_in",
+          "transitionIn": "dip_black"
+        },
+        {
+          "startSec": 5,
+          "endSec": 12.2,
+          "assetType": "yt_clip",
+          "assetKey": "students_study_01",
+          "cameraMotion": "push_in",
+          "clipStartSec": 0,
+          "transitionIn": "pixel_dissolve"
+        },
+        {
+          "startSec": 12.2,
+          "endSec": 17.5,
+          "assetType": "yt_clip",
+          "assetKey": "earth_orbit_01",
+          "cameraMotion": "steady",
+          "clipStartSec": 0,
+          "transitionIn": "crossfade"
+        },
+        {
+          "startSec": 17.5,
+          "endSec": 25,
+          "assetType": "ai_scene",
+          "assetKey": "s01_dark_phone_glow",
+          "cameraMotion": "push_in",
+          "transitionIn": "pixel_dissolve"
+        },
+        {
+          "startSec": 25,
+          "endSec": 30.8,
+          "assetType": "yt_clip",
+          "assetKey": "phone_night_01",
+          "cameraMotion": "steady",
+          "clipStartSec": 0,
+          "transitionIn": "crossfade"
+        },
+        {
+          "startSec": 30.8,
+          "endSec": 36.5,
+          "assetType": "geometric_pattern",
+          "assetKey": "geo_pixel_matrix",
+          "cameraMotion": "steady",
+          "transitionIn": "pixel_dissolve"
+        },
+        {
+          "startSec": 36.5,
+          "endSec": 45.5,
+          "assetType": "yt_clip",
+          "assetKey": "phone_night_01",
+          "cameraMotion": "push_in",
+          "clipStartSec": 4,
+          "transitionIn": "crossfade"
+        }
+      ],
+      "kineticTexts": [
+        {
+          "startSec": 0.4,
+          "endSec": 4.3,
+          "primaryText": "SCREEN KE US PAAR",
+          "secondaryText": "Class 5 — Annual Function",
+          "style": "title_slam"
+        },
+        {
+          "startSec": 5.1,
+          "endSec": 12,
+          "speaker": "NARRATOR",
+          "primaryText": "Education, collaboration & digital communication skills",
+          "style": "subtitle_clean"
+        },
+        {
+          "startSec": 12.5,
+          "endSec": 17.2,
+          "speaker": "NARRATOR",
+          "primaryText": "ये एक ऐसी invention थी जिसने पूरी दुनिया को connect किया",
+          "style": "dialogue_punch"
+        },
+        {
+          "startSec": 17.6,
+          "endSec": 24.8,
+          "speaker": "NARRATOR",
+          "primaryText": "लेकिन आज हम इसी powerful tool का misuse कर रहे हैं",
+          "style": "dialogue_punch"
+        },
+        {
+          "startSec": 25.2,
+          "endSec": 30.4,
+          "primaryText": "Distraction, negativity & unnecessary comparison",
+          "style": "subtitle_clean"
+        },
+        {
+          "startSec": 31,
+          "endSec": 36.2,
+          "speaker": "NARRATOR",
+          "primaryText": "The real problem is how we choose to use it",
+          "style": "dialogue_punch"
+        },
+        {
+          "startSec": 39.5,
+          "endSec": 45,
+          "primaryText": "कहीं न कहीं हम अपनी real world से disconnect होते जा रहे हैं",
+          "style": "poetry_hero"
+        }
+      ]
+    },
+    {
+      "id": "scene_02_song1_connection",
+      "startSec": 45.5,
+      "endSec": 112.9,
+      "mode": "yt_video",
+      "mood": "warm_home",
+      "pixelOverlay": 0.04,
+      "shots": [
+        {
+          "startSec": 45.5,
+          "endSec": 53,
+          "assetType": "yt_clip",
+          "assetKey": "fiber_glow_01",
+          "cameraMotion": "push_in",
+          "clipStartSec": 0,
+          "transitionIn": "pixel_dissolve"
+        },
+        {
+          "startSec": 53,
+          "endSec": 62.5,
+          "assetType": "yt_clip",
+          "assetKey": "golden_mountains_01",
+          "cameraMotion": "steady",
+          "clipStartSec": 0,
+          "transitionIn": "crossfade"
+        },
+        {
+          "startSec": 62.5,
+          "endSec": 72.5,
+          "assetType": "yt_clip",
+          "assetKey": "earth_night_01",
+          "cameraMotion": "push_in",
+          "clipStartSec": 0,
+          "transitionIn": "crossfade"
+        },
+        {
+          "startSec": 72.5,
+          "endSec": 82,
+          "assetType": "ai_scene",
+          "assetKey": "s01_connected_globe",
+          "cameraMotion": "pull_out",
+          "transitionIn": "crossfade"
+        },
+        {
+          "startSec": 82,
+          "endSec": 91.5,
+          "assetType": "yt_clip",
+          "assetKey": "ocean_drone_01",
+          "cameraMotion": "steady",
+          "clipStartSec": 0,
+          "transitionIn": "whip"
+        },
+        {
+          "startSec": 91.5,
+          "endSec": 102,
+          "assetType": "yt_clip",
+          "assetKey": "diwali_diyas_01",
+          "cameraMotion": "push_in",
+          "clipStartSec": 0,
+          "transitionIn": "crossfade"
+        },
+        {
+          "startSec": 102,
+          "endSec": 112.9,
+          "assetType": "yt_clip",
+          "assetKey": "earth_orbit_01",
+          "cameraMotion": "steady",
+          "clipStartSec": 8,
+          "transitionIn": "crossfade"
+        }
+      ],
+      "kineticTexts": [
+        {
+          "startSec": 46,
+          "endSec": 51.8,
+          "primaryText": "THE DIGITAL SPARK",
+          "secondaryText": "When Screens First Connected Us",
+          "style": "title_slam"
+        },
+        {
+          "startSec": 54,
+          "endSec": 61.5,
+          "primaryText": "पाया मैंने पाया तुम्हें, रब ने मिलाया तुम्हें",
+          "style": "poetry_hero"
+        },
+        {
+          "startSec": 83,
+          "endSec": 90,
+          "primaryText": "तुम जो आए जिंदगी में बात बन गई",
+          "style": "poetry_hero"
+        }
+      ]
+    },
+    {
+      "id": "scene_03_whatsapp_voice",
+      "startSec": 112.9,
+      "endSec": 126.4,
+      "mode": "hybrid",
+      "mood": "whatsapp_emerald",
+      "pixelOverlay": 0.18,
+      "shots": [
+        {
+          "startSec": 112.9,
+          "endSec": 117.2,
+          "assetType": "ai_scene",
+          "assetKey": "s03_whatsapp_portal",
+          "cameraMotion": "push_in",
+          "transitionIn": "pixel_dissolve"
+        },
+        {
+          "startSec": 117.2,
+          "endSec": 122.2,
+          "assetType": "yt_clip",
+          "assetKey": "data_stream_01",
+          "cameraMotion": "push_in",
+          "clipStartSec": 0,
+          "transitionIn": "whip"
+        },
+        {
+          "startSec": 122.2,
+          "endSec": 126.4,
+          "assetType": "yt_clip",
+          "assetKey": "earth_spin_01",
+          "cameraMotion": "steady",
+          "clipStartSec": 0,
+          "transitionIn": "pixel_dissolve"
+        }
+      ],
+      "kineticTexts": [
+        {
+          "startSec": 113,
+          "endSec": 116.8,
+          "primaryText": "WHATSAPP",
+          "secondaryText": "A Powerful Communication Tool",
+          "style": "title_slam"
+        },
+        {
+          "startSec": 117.3,
+          "endSec": 122,
+          "speaker": "WHATSAPP",
+          "primaryText": "I transform the way you interact with one another",
+          "style": "dialogue_punch"
+        },
+        {
+          "startSec": 122.3,
+          "endSec": 126,
+          "speaker": "WHATSAPP",
+          "primaryText": "I connect the whole world with one click",
+          "style": "dialogue_punch"
+        }
+      ]
+    },
+    {
+      "id": "scene_04_song2_zindagi",
+      "startSec": 126.4,
+      "endSec": 195,
+      "mode": "yt_video",
+      "mood": "sunrise_triumph",
+      "pixelOverlay": 0.05,
+      "shots": [
+        {
+          "startSec": 126.4,
+          "endSec": 134.5,
+          "assetType": "yt_clip",
+          "assetKey": "clouds_sky_01",
+          "cameraMotion": "push_in",
+          "clipStartSec": 0,
+          "transitionIn": "dip_black"
+        },
+        {
+          "startSec": 134.5,
+          "endSec": 144,
+          "assetType": "yt_clip",
+          "assetKey": "balloons_sky_01",
+          "cameraMotion": "steady",
+          "clipStartSec": 0,
+          "transitionIn": "whip"
+        },
+        {
+          "startSec": 144,
+          "endSec": 154,
+          "assetType": "yt_clip",
+          "assetKey": "sea_waves_01",
+          "cameraMotion": "push_in",
+          "clipStartSec": 0,
+          "transitionIn": "crossfade"
+        },
+        {
+          "startSec": 154,
+          "endSec": 164,
+          "assetType": "yt_clip",
+          "assetKey": "ocean_drone_01",
+          "cameraMotion": "steady",
+          "clipStartSec": 4,
+          "transitionIn": "whip"
+        },
+        {
+          "startSec": 164,
+          "endSec": 174.5,
+          "assetType": "yt_clip",
+          "assetKey": "golden_mountains_01",
+          "cameraMotion": "steady",
+          "clipStartSec": 0,
+          "transitionIn": "crossfade"
+        },
+        {
+          "startSec": 174.5,
+          "endSec": 185,
+          "assetType": "yt_clip",
+          "assetKey": "fireworks_01",
+          "cameraMotion": "push_in",
+          "clipStartSec": 0,
+          "transitionIn": "whip"
+        },
+        {
+          "startSec": 185,
+          "endSec": 195,
+          "assetType": "yt_clip",
+          "assetKey": "balloons_sky_01",
+          "cameraMotion": "steady",
+          "clipStartSec": 2,
+          "transitionIn": "crossfade"
+        }
+      ],
+      "kineticTexts": [
+        {
+          "startSec": 135.5,
+          "endSec": 142.5,
+          "primaryText": "जो दिल से लगे उसे कह दो HI HI HI",
+          "style": "poetry_hero"
+        },
+        {
+          "startSec": 145.5,
+          "endSec": 152.5,
+          "primaryText": "जो दिल ना लगे उसे कह दो BYE BYE BYE",
+          "style": "poetry_hero"
+        },
+        {
+          "startSec": 166,
+          "endSec": 173,
+          "primaryText": "कह दो मुस्कुराहट को HI, घबराहट को BYE",
+          "style": "poetry_hero"
+        },
+        {
+          "startSec": 176,
+          "endSec": 184,
+          "primaryText": "LOVE YOU ZINDAGI",
+          "secondaryText": "Live Beyond The Screen",
+          "style": "title_slam"
+        }
+      ]
+    },
+    {
+      "id": "scene_05_youtube_snapchat",
+      "startSec": 195,
+      "endSec": 250.95,
+      "mode": "hybrid",
+      "mood": "youtube_amber",
+      "pixelOverlay": 0.15,
+      "shots": [
+        {
+          "startSec": 195,
+          "endSec": 203,
+          "assetType": "ai_scene",
+          "assetKey": "s05_youtube_studio_desk",
+          "cameraMotion": "push_in",
+          "transitionIn": "pixel_dissolve"
+        },
+        {
+          "startSec": 203,
+          "endSec": 212,
+          "assetType": "geometric_pattern",
+          "assetKey": "geo_prism",
+          "cameraMotion": "steady",
+          "transitionIn": "crossfade"
+        },
+        {
+          "startSec": 212,
+          "endSec": 215,
+          "assetType": "yt_clip",
+          "assetKey": "indian_cooking_01",
+          "cameraMotion": "push_in",
+          "clipStartSec": 0,
+          "transitionIn": "whip"
+        },
+        {
+          "startSec": 215,
+          "endSec": 217.6,
+          "assetType": "yt_clip",
+          "assetKey": "stock_chart_01",
+          "cameraMotion": "push_in",
+          "clipStartSec": 0,
+          "transitionIn": "whip"
+        },
+        {
+          "startSec": 217.6,
+          "endSec": 220.4,
+          "assetType": "yt_clip",
+          "assetKey": "balloons_sky_01",
+          "cameraMotion": "steady",
+          "clipStartSec": 0,
+          "transitionIn": "whip"
+        },
+        {
+          "startSec": 220.4,
+          "endSec": 226,
+          "assetType": "yt_clip",
+          "assetKey": "neon_drive_01",
+          "cameraMotion": "push_in",
+          "clipStartSec": 0,
+          "transitionIn": "whip"
+        },
+        {
+          "startSec": 226,
+          "endSec": 236.5,
+          "assetType": "ai_scene",
+          "assetKey": "s05_youtube_studio_desk",
+          "cameraMotion": "pull_out",
+          "transitionIn": "pixel_dissolve"
+        },
+        {
+          "startSec": 236.5,
+          "endSec": 244,
+          "assetType": "ai_scene",
+          "assetKey": "s05_snapchat_prism_illusions",
+          "cameraMotion": "ken_burns",
+          "transitionIn": "pixel_dissolve"
+        },
+        {
+          "startSec": 244,
+          "endSec": 250.95,
+          "assetType": "yt_clip",
+          "assetKey": "neon_tunnel_01",
+          "cameraMotion": "push_in",
+          "clipStartSec": 0,
+          "transitionIn": "whip"
+        }
+      ],
+      "kineticTexts": [
+        {
+          "startSec": 196,
+          "endSec": 202,
+          "primaryText": "YOUTUBE",
+          "secondaryText": "हर मुश्किल का हल?",
+          "style": "title_slam"
+        },
+        {
+          "startSec": 203.5,
+          "endSec": 211,
+          "primaryText": "यहाँ सबको अपना जीवन सफल लगने लगा",
+          "style": "subtitle_clean"
+        },
+        {
+          "startSec": 212.15,
+          "endSec": 214.7,
+          "speaker": "MUMMY",
+          "primaryText": "पनीर की सब्जी कैसे बनाएं?",
+          "style": "dialogue_punch"
+        },
+        {
+          "startSec": 214.9,
+          "endSec": 217.4,
+          "speaker": "PAPA",
+          "primaryText": "किस stock में पैसे लगाएं?",
+          "style": "dialogue_punch"
+        },
+        {
+          "startSec": 217.6,
+          "endSec": 220.2,
+          "speaker": "KIDS",
+          "primaryText": "कोई तो cartoon channel लगाएं!",
+          "style": "dialogue_punch"
+        },
+        {
+          "startSec": 220.5,
+          "endSec": 225.5,
+          "speaker": "YOUNGSTERS",
+          "primaryText": "पैसे कैसे कमाएं? पैसे कैसे कमाएं?",
+          "style": "dialogue_punch"
+        },
+        {
+          "startSec": 227,
+          "endSec": 235.5,
+          "primaryText": "लोग इतने निर्भर हो गए — from so-called influencers",
+          "style": "subtitle_clean"
+        },
+        {
+          "startSec": 237,
+          "endSec": 243,
+          "primaryText": "SNAPCHAT",
+          "secondaryText": "फिल्टर्स की चमक",
+          "style": "title_slam"
+        },
+        {
+          "startSec": 244.5,
+          "endSec": 250.6,
+          "speaker": "NARRATOR",
+          "primaryText": "रंग बदलते-बदलते Snapchat ने इंसान ही बदल दिया!",
+          "style": "dialogue_punch"
+        }
+      ]
+    },
+    {
+      "id": "scene_06_song3_snapchat_craze",
+      "startSec": 250.95,
+      "endSec": 292.8,
+      "mode": "yt_video",
+      "mood": "neon_pop",
+      "pixelOverlay": 0.12,
+      "shots": [
+        {
+          "startSec": 250.95,
+          "endSec": 260,
+          "assetType": "yt_clip",
+          "assetKey": "cute_puppy_01",
+          "cameraMotion": "push_in",
+          "clipStartSec": 0,
+          "transitionIn": "cut"
+        },
+        {
+          "startSec": 260,
+          "endSec": 271,
+          "assetType": "yt_clip",
+          "assetKey": "dogs_playing_01",
+          "cameraMotion": "steady",
+          "clipStartSec": 0,
+          "transitionIn": "whip"
+        },
+        {
+          "startSec": 271,
+          "endSec": 282,
+          "assetType": "yt_clip",
+          "assetKey": "puppy_playtime_01",
+          "cameraMotion": "steady",
+          "clipStartSec": 0,
+          "transitionIn": "whip"
+        },
+        {
+          "startSec": 282,
+          "endSec": 292.8,
+          "assetType": "yt_clip",
+          "assetKey": "dogs_playing_01",
+          "cameraMotion": "push_in",
+          "clipStartSec": 6,
+          "transitionIn": "crossfade"
+        }
+      ],
+      "kineticTexts": [
+        {
+          "startSec": 252,
+          "endSec": 258.5,
+          "primaryText": "FILTER CRAZE!",
+          "secondaryText": "Real vs Virtual",
+          "style": "title_slam"
+        }
+      ]
+    },
+    {
+      "id": "scene_07_instagram_disconnect",
+      "startSec": 292.8,
+      "endSec": 303.9,
+      "mode": "hybrid",
+      "mood": "insta_dusk",
+      "pixelOverlay": 0.2,
+      "shots": [
+        {
+          "startSec": 292.8,
+          "endSec": 298.5,
+          "assetType": "ai_scene",
+          "assetKey": "s07_instagram_neon_void",
+          "cameraMotion": "push_in",
+          "transitionIn": "pixel_dissolve"
+        },
+        {
+          "startSec": 298.5,
+          "endSec": 303.9,
+          "assetType": "yt_clip",
+          "assetKey": "phone_night_01",
+          "cameraMotion": "push_in",
+          "clipStartSec": 3,
+          "transitionIn": "crossfade"
+        }
+      ],
+      "kineticTexts": [
+        {
+          "startSec": 293.3,
+          "endSec": 297.8,
+          "primaryText": "INSTAGRAM",
+          "secondaryText": "Connected Globally, Lost Locally",
+          "style": "title_slam"
+        },
+        {
+          "startSec": 298.6,
+          "endSec": 303.5,
+          "speaker": "NARRATOR",
+          "primaryText": "कहीं न कहीं हम खुद से ही disconnect होते जा रहे हैं",
+          "style": "dialogue_punch"
+        }
+      ]
+    },
+    {
+      "id": "scene_08_song4_tamil_vibe",
+      "startSec": 303.9,
+      "endSec": 377.5,
+      "mode": "yt_video",
+      "mood": "festive_gold",
+      "pixelOverlay": 0.08,
+      "shots": [
+        {
+          "startSec": 303.9,
+          "endSec": 312,
+          "assetType": "yt_clip",
+          "assetKey": "diwali_diyas_01",
+          "cameraMotion": "push_in",
+          "clipStartSec": 0,
+          "transitionIn": "dip_black"
+        },
+        {
+          "startSec": 312,
+          "endSec": 324,
+          "assetType": "yt_clip",
+          "assetKey": "concert_lights_01",
+          "cameraMotion": "push_in",
+          "clipStartSec": 0,
+          "transitionIn": "whip"
+        },
+        {
+          "startSec": 324,
+          "endSec": 336,
+          "assetType": "yt_clip",
+          "assetKey": "neon_tunnel_01",
+          "cameraMotion": "steady",
+          "clipStartSec": 4,
+          "transitionIn": "whip"
+        },
+        {
+          "startSec": 336,
+          "endSec": 348,
+          "assetType": "yt_clip",
+          "assetKey": "fireworks_01",
+          "cameraMotion": "push_in",
+          "clipStartSec": 3,
+          "transitionIn": "whip"
+        },
+        {
+          "startSec": 348,
+          "endSec": 362,
+          "assetType": "yt_clip",
+          "assetKey": "concert_lights_01",
+          "cameraMotion": "steady",
+          "clipStartSec": 8,
+          "transitionIn": "whip"
+        },
+        {
+          "startSec": 362,
+          "endSec": 377.5,
+          "assetType": "yt_clip",
+          "assetKey": "diwali_diyas_01",
+          "cameraMotion": "push_in",
+          "clipStartSec": 2,
+          "transitionIn": "crossfade"
+        }
+      ],
+      "kineticTexts": [
+        {
+          "startSec": 305,
+          "endSec": 310.5,
+          "primaryText": "THE REEL RHYTHM",
+          "secondaryText": "Unstoppable Viral Beats",
+          "style": "title_slam"
+        }
+      ]
+    },
+    {
+      "id": "scene_09_ai_awakening",
+      "startSec": 377.5,
+      "endSec": 411.6,
+      "mode": "hybrid",
+      "mood": "ai_cyber",
+      "pixelOverlay": 0.24,
+      "shots": [
+        {
+          "startSec": 377.5,
+          "endSec": 385.5,
+          "assetType": "ai_scene",
+          "assetKey": "s09_ai_neural_core",
+          "cameraMotion": "dramatic_zoom",
+          "transitionIn": "pixel_dissolve"
+        },
+        {
+          "startSec": 385.5,
+          "endSec": 391.5,
+          "assetType": "yt_clip",
+          "assetKey": "circuit_board_01",
+          "cameraMotion": "push_in",
+          "clipStartSec": 0,
+          "transitionIn": "pixel_dissolve"
+        },
+        {
+          "startSec": 391.5,
+          "endSec": 396.5,
+          "assetType": "yt_clip",
+          "assetKey": "neural_plexus_01",
+          "cameraMotion": "steady",
+          "clipStartSec": 0,
+          "transitionIn": "crossfade"
+        },
+        {
+          "startSec": 396.5,
+          "endSec": 404,
+          "assetType": "ai_scene",
+          "assetKey": "s09_ai_awakening_horizon",
+          "cameraMotion": "dramatic_zoom",
+          "transitionIn": "dip_black"
+        },
+        {
+          "startSec": 404,
+          "endSec": 411.6,
+          "assetType": "geometric_pattern",
+          "assetKey": "geo_pixel_matrix",
+          "cameraMotion": "steady",
+          "transitionIn": "pixel_dissolve"
+        }
+      ],
+      "kineticTexts": [
+        {
+          "startSec": 378,
+          "endSec": 384.5,
+          "primaryText": "ARTIFICIAL INTELLIGENCE",
+          "secondaryText": "Where Machines Can Think",
+          "style": "title_slam"
+        },
+        {
+          "startSec": 385.6,
+          "endSec": 391.2,
+          "speaker": "AI SYSTEM",
+          "primaryText": "Hello humans, I am Artificial Intelligence",
+          "style": "dialogue_punch"
+        },
+        {
+          "startSec": 391.6,
+          "endSec": 396,
+          "primaryText": "I can write, solve, create & even speak like you",
+          "style": "subtitle_clean"
+        },
+        {
+          "startSec": 397,
+          "endSec": 403.5,
+          "speaker": "AI CORE",
+          "primaryText": "तुमने हमें बनाया है, हम तुम्हारी दुनिया में आए हैं",
+          "style": "dialogue_punch"
+        },
+        {
+          "startSec": 404.5,
+          "endSec": 411.2,
+          "primaryText": "WE ARE AI",
+          "secondaryText": "Artificial Intelligence",
+          "style": "title_slam"
+        }
+      ]
+    },
+    {
+      "id": "scene_10_finale_future_is_ours",
+      "startSec": 411.6,
+      "endSec": 478.53,
+      "mode": "hybrid",
+      "mood": "ai_sunrise",
+      "pixelOverlay": 0.14,
+      "shots": [
+        {
+          "startSec": 411.6,
+          "endSec": 420.5,
+          "assetType": "ai_scene",
+          "assetKey": "s10_digital_dawn_earth",
+          "cameraMotion": "push_in",
+          "transitionIn": "pixel_dissolve"
+        },
+        {
+          "startSec": 420.5,
+          "endSec": 430,
+          "assetType": "yt_clip",
+          "assetKey": "space_sunrise_01",
+          "cameraMotion": "push_in",
+          "clipStartSec": 0,
+          "transitionIn": "crossfade"
+        },
+        {
+          "startSec": 430,
+          "endSec": 439.5,
+          "assetType": "yt_clip",
+          "assetKey": "blue_network_01",
+          "cameraMotion": "steady",
+          "clipStartSec": 0,
+          "transitionIn": "whip"
+        },
+        {
+          "startSec": 439.5,
+          "endSec": 449.5,
+          "assetType": "yt_clip",
+          "assetKey": "cyber_city_01",
+          "cameraMotion": "push_in",
+          "clipStartSec": 0,
+          "transitionIn": "whip"
+        },
+        {
+          "startSec": 449.5,
+          "endSec": 458.5,
+          "assetType": "yt_clip",
+          "assetKey": "earth_daynight_01",
+          "cameraMotion": "steady",
+          "clipStartSec": 0,
+          "transitionIn": "crossfade"
+        },
+        {
+          "startSec": 458.5,
+          "endSec": 468,
+          "assetType": "ai_scene",
+          "assetKey": "s10_stage_triumph_rays",
+          "cameraMotion": "dramatic_zoom",
+          "transitionIn": "whip"
+        },
+        {
+          "startSec": 468,
+          "endSec": 478.53,
+          "assetType": "yt_clip",
+          "assetKey": "fireworks_01",
+          "cameraMotion": "push_in",
+          "clipStartSec": 2,
+          "transitionIn": "crossfade"
+        }
+      ],
+      "kineticTexts": [
+        {
+          "startSec": 412.5,
+          "endSec": 419.5,
+          "primaryText": "अंधेरों से निकला एक नया सवेरा",
+          "secondaryText": "Code की धड़कन, Data का बसेरा",
+          "style": "poetry_hero"
+        },
+        {
+          "startSec": 421.5,
+          "endSec": 429,
+          "primaryText": "Binary सपनों में रोशनी जगाई",
+          "secondaryText": "Future की कहानी दुनिया ने सुनाई",
+          "style": "poetry_hero"
+        },
+        {
+          "startSec": 431,
+          "endSec": 438.5,
+          "primaryText": "Circuit में सोच है, Logic का राग है",
+          "secondaryText": "Learning Every Second, Breaking Every Record",
+          "style": "poetry_hero"
+        },
+        {
+          "startSec": 440.5,
+          "endSec": 448.5,
+          "primaryText": "हम हैं नई उम्मीद, हम हैं नई पहचान",
+          "secondaryText": "मशीन से इंसान तक सफर महान",
+          "style": "poetry_hero"
+        },
+        {
+          "startSec": 450.5,
+          "endSec": 457.5,
+          "primaryText": "Zero से One, सपनों का रंग",
+          "secondaryText": "Together We Are One, AI के संग",
+          "style": "poetry_hero"
+        },
+        {
+          "startSec": 459.5,
+          "endSec": 467,
+          "primaryText": "Machine और Human — Side by Side",
+          "secondaryText": "Together Forever With Love As Our Guide",
+          "style": "poetry_hero"
+        },
+        {
+          "startSec": 469,
+          "endSec": 477.5,
+          "primaryText": "THE FUTURE IS OURS",
+          "secondaryText": "कल हमारा है • Class 5",
+          "style": "title_slam"
+        }
+      ]
+    }
+  ]
+}
